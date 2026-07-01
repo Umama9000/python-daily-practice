@@ -1,6 +1,5 @@
-f = open("data.txt", "w")
-f.write("Python practice")
-f.close()
+with open("data.txt", "w") as f:
+    f.write("Python practice")
 
 print("File saved")
 
