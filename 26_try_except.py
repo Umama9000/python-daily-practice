@@ -1,5 +1,5 @@
 try:
     x = int(input("Enter: "))
     print(x)
-except:
-    print("Error")
+except ValueError:
+    print("Error: please enter a valid integer")
