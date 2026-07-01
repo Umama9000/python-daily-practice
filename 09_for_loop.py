@@ -1,18 +1,6 @@
+from utils import sum_range
+
 for i in range(1, 6):
     print(i)
 
-sum = 0
-for j in range(1, 4):
-    sum += j
-print(sum)
-
-
-
-
-
-
-
-
-
-
-
+print(sum_range(1, 4))

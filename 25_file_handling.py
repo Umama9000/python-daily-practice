@@ -1,6 +1,4 @@
-f = open("data.txt", "w")
-f.write("Python practice")
-f.close()
+from utils import write_file
 
+write_file("data.txt", "Python practice")
 print("File saved")
-

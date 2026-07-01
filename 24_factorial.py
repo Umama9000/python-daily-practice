@@ -1,7 +1,4 @@
-n = int(input("Enter number: "))
-fact = 1
+from utils import factorial, get_int_input
 
-for i in range(1, n + 1):
-    fact *= i
-
-print(fact)
+n = get_int_input("Enter number: ")
+print(factorial(n))
