@@ -1,6 +1,8 @@
-num = int(input("Enter number: "))
+from utils import get_int_input, is_positive
 
-if num > 0:
+num = get_int_input("Enter number: ")
+
+if is_positive(num):
     print("Positive")
 else:
     print("Negative")

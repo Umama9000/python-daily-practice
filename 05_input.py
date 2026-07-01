@@ -1,5 +1,7 @@
-user = input("Enter name: ")
+from utils import get_int_input, get_str_input
+
+user = get_str_input("Enter name: ")
 print("Hi", user)
 
-num = int(input("Enter number: "))
+num = get_int_input("Enter number: ")
 print(num * 2)
